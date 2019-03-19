@@ -1,4 +1,11 @@
 # **Graph Theory Project Year 3 - Ultan Kearns G00343745**
 
 ## About this project
-This project is designed to perform regular expressions so far I have implemented concatenate '.', Kleene star '*' and the or '|' operations in this regular expression engine.  This project was coded using python version 3.6.7 which is currently the latest version and the project is composed of three classes.  The three classes are as follows: 1. Regex.py - which asks user to enter in the expression they wish to perform, this then calls the second class postfix.py which parses the regular expression from infix to postfix, regex.py 2. The second class postfix takes in the query string and converts the regular expression to postfix, then it sends the postfix string and query string to the operators class. 3. The operators class is composed up of NFAs to calculate
+### Operators userd
+This project is designed to perform regular expressions so far I have implemented concatenate '.', Kleene star '*' and the or '|' operations in this regular expression engine.  
+This project was coded using **python version 3.6.7** which is currently the latest version and the project is composed of three classes.
+### Classes and Architecture  
+The three classes are as follows: 
+1. **Regex.py - which asks user to enter in the expression they wish to perform, this then calls the second class postfix.py which parses the regular expression from infix to postfix, regex.py **
+2.** The second class postfix takes in the query string and converts the regular expression to postfix, then it sends the postfix string and query string to the operators class.** 
+3. **The operators class is composed up of NFAs to calculate if the regular expression evaluates to true or false based on the input of querystring and the expression itself.**
