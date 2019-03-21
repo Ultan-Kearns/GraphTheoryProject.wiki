@@ -1,4 +1,7 @@
 #Research for project
-##  **How I researched this project**
 
-## 
+##  **How I researched this project**
+I took about 2 weeks researching this project as I wanted an in depth understanding of the problem at hand.  I began researching watching the lecture videos and with wikipedia.  I looked into Thompson's construction through wikipedia and found nearly everything I needed to know there.  I also checked out a few links from Thompson's construction's wiki page and found a lot of information relevant to the project.  I also learned a lot from Introduction to Graph Theory by Richard Trudeau which explained and consolidated the concepts of Graph Theory for me.  I also found the lecture material incredibly helpful as well as the videos.
+
+## Things I learned
+As I researched more and more about the project I found that the problem could be broken down into a series of smaller problems.  As I see it the project can be broken down into two sections, the shunting yard algorithm implementation and the series of NFA's to perform the regular expression on a query string.  Once I started drawing diagrams for the NFA's I found that the pieces of the project were easy to understand and that I couldn't see the forest from the trees.  I began trying to implement the full Posix set late into the project as I couldn't completely understand how to implement the concepts in code.  When I went through the code in the video lectures I found that when I broke each issue I was having down that I could easily solve the smaller problems and I could build up the solution for the bigger and more complex problem.
