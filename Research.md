@@ -6,8 +6,9 @@ I took about 2 weeks researching this project as I wanted an in depth understand
 ## Resources Expanded
 
 
-    `https://en.wikipedia.org/wiki/Regular_expression` - This resource details what a regular expression is essentially
-    https://www.regular-expressions.info/engine.html - This resource breaks down the internals of a regex engine
+    https://en.wikipedia.org/wiki/Regular_expression - This resource gave me insights into how to use and perform regular expressions, it explained the background and history of regular expressions as well as their purpose.  It also told me about the POSIX standard for regex engines and offered a helpful diagram on the Kleene star.
+
+    https://www.regular-expressions.info/engine.html - This site gave me a lot of information on regex engines and how they are supposed to perform
     https://www.princeton.edu/~mlovett/reference/Regular-Expressions.pdf
     https://medium.com/@DmitrySoshnikov/building-a-regexp-machine-part-1-regular-grammars-d4986b585d7e - This resource goes over regular grammars
     https://medium.com/@DmitrySoshnikov/building-a-regexp-machine-part-2-finite-automata-nfa-fragments-5a7c5c005ef0 - This is essentially part two of above resource
