@@ -3,7 +3,15 @@
 ##  **How I researched this project**
 I took about 2 weeks researching this project as I wanted an in depth understanding of the problem at hand.  I began researching watching the lecture videos and with wikipedia.  I looked into Thompson's construction through wikipedia and found nearly everything I needed to know there.  I also checked out a few links from Thompson's construction's wiki page and found a lot of information relevant to the project.  I also learned a lot from Introduction to Graph Theory by Richard Trudeau which explained and consolidated the concepts of Graph Theory for me.  I also found the lecture material incredibly helpful as well as the videos.
 
-## Resources and why I cho
+## How a regex engine works and history
+A regular expression engine is designed for string pattern matching and has a wide range of applications such as detecting strings in a text or substrings.  Regex engines first originated in 1968 and were improved upon by many programmers, in the programming language Perl more complicated forms of the regex engine arose.  Regex engines are ubiquitous today and are found in all good text editors, IDE's and browsers.  Regular expressions can be broken down into Boolean or, quantifiers and wildcards I will give examples of these below:
+
+* **Boolean or** eg: (A|B) will detect either an 'A' or a 'B' but not both
+* **Quantifiers** these include commands used to quantify so operations such as:
+  *  ? operator which means one or zero occurrence eg: 1? will accept a blank or '1' but will not accept strings such as 11 or 1111
+  
+
+## Resources and why I chose them
 https://en.wikipedia.org/wiki/Regular_expression - This resource gave me insights into how to use and perform regular expressions, it explained the background and history of regular expressions as well as their purpose.  It also told me about the POSIX standard for regex engines and offered a helpful diagram on the Kleene star.
 
 * https://www.regular-expressions.info/engine.html - This site gave me a lot of information on regex engines and how they are supposed to perform. It also gave me some examples of what to implement in the regular expression engine.
@@ -20,7 +28,6 @@ https://en.wikipedia.org/wiki/Regular_expression - This resource gave me insight
 * https://en.wikipedia.org/wiki/Infix_notation - Explains what infix notation is and also how it differs from postfix which really gave me a lot to think about in trying to apply the shunting yard algorithm.
 
 * Course Materials - The course materials provided much needed information which really helped in developing this project.  I probably wouldn't have been able to break the problem down if not for the video lectures as they helped clarify in my mind what I was misunderstanding about the project.  The slides were also helpful and I thought I'd supplement the course with the book I mentioned above, together they really provided a great introduction into the field of graph theory. 
-
 
 ## Things I learned
 As I researched more and more about the project I found that the problem could be broken down into a series of smaller problems.  As I see it the project can be broken down into two sections, the shunting yard algorithm implementation and the series of NFA's to perform the regular expression on a query string.  Once I started drawing diagrams for the NFA's I found that the pieces of the project were easy to understand and that I couldn't see the forest from the trees.  I began trying to implement the full Posix set late into the project as I couldn't completely understand how to implement the concepts in code.  When I went through the code in the video lectures I found that when I broke each issue I was having down that I could easily solve the smaller problems and I could build up the solution for the bigger and more complex problem.
