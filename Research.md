@@ -9,7 +9,7 @@ A regular expression engine is designed for string pattern matching and has a wi
 * **Boolean or** eg: (A|B) will detect either an 'A' or a 'B' but not both
 * **Quantifiers** these include commands used to quantify so operations such as:
   *  '?' operator which means one or zero occurrence eg: 1? will accept a blank or '1' but will not accept strings such as 11 or 1111
-  * '&ast' operator indicates zero or more occurrences of the character and is similar to the command above but will accept strings such as 1111 eg: 1&ast accepts blank or any number of 1s
+  * &ast; operator indicates zero or more occurrences of the character and is similar to the command above but will accept strings such as 1111 eg: 1&ast accepts blank or any number of 1s
   * '+' operator indicates one or more of the preceding element and is very similar to '&ast' eg: ab+c accepts abc, abbbc but does not accept ac and that is the crucial difference between '+' and '&ast'
 
 ## Resources and why I chose them
