@@ -8,18 +8,19 @@ https://en.wikipedia.org/wiki/Regular_expression - This resource gave me insight
 
 * https://www.regular-expressions.info/engine.html - This site gave me a lot of information on regex engines and how they are supposed to perform. It also gave me some examples of what to implement in the regular expression engine.
 
-   * https://www.princeton.edu/~mlovett/reference/Regular-Expressions.pdf - This is a long resource and is about 196 pages I used this resource for reference as it offered more insights into how to apply the ideas discussed in lectures.  This resource is from Princeton University located in New Jersey.
+* https://www.princeton.edu/~mlovett/reference/Regular-Expressions.pdf - This is a long resource and is about 196 pages I used this resource for reference as it offered more insights into how to apply the ideas discussed in lectures.  This resource is from Princeton University located in New Jersey.
 
 * https://medium.com/@DmitrySoshnikov/building-a-regexp-machine-part-1-regular-grammars-d4986b585d7e - This resource goes over regular grammars and talks about building a regex engine.  It provided helpful diagrams and explanations which I tried to implement into the final build of the project.
     
-* https://medium.com/@DmitrySoshnikov/building-a-regexp-machine-part-2-finite-automata-nfa-fragments-5a7c5c005ef0 - This is essentially part two of above resource and discusses nfa fragments.
+ * https://medium.com/@DmitrySoshnikov/building-a-regexp-machine-part-2-finite-automata-nfa-fragments-5a7c5c005ef0 - This is essentially part two of above resource and discusses nfa fragments.
     
- * https://www.goodreads.com/book/show/388049.Introduction_to_Graph_Theory - This resource goes over the theory behind Graph theory which I thought would be useful for this module(Highly recommended book).  I found the ideas in this book were particularly useful and it really helped me understand what graph theory is and it's applications.  The book is more theory based and provided a lot of useful information which I applied to this project.
+* https://www.goodreads.com/book/show/388049.Introduction_to_Graph_Theory - This resource goes over the theory behind Graph theory which I thought would be useful for this module(Highly recommended book).  I found the ideas in this book were particularly useful and it really helped me understand what graph theory is and it's applications.  The book is more theory based and provided a lot of useful information which I applied to this project.
    
 * https://en.wikipedia.org/wiki/Thompson's_construction - This resource defines the implementation of thompsons construction and describes the theory behind it.  This resource was indispensable and really brought the whole project into focus for me.  It goes over everything that is necessary to know about the project in order to complete it.  It's also an interesting concept and shows how graph theory is applied in computer science.
 
 * https://en.wikipedia.org/wiki/Infix_notation - Explains what infix notation is and also how it differs from postfix which really gave me a lot to think about in trying to apply the shunting yard algorithm.
-  Course Materials
+
+* Course Materials - The course materials provided much needed information which really helped in developing this project.  I probably wouldn't have been able to break the problem down if not for the video lectures as they helped clarify in my mind what I was misunderstanding about the project.  The slides were also helpful and I thought I'd supplement the course with the book I mentioned above, together they really provided a great introduction into the field of graph theory. 
 
 
 ## Things I learned
