@@ -1,4 +1,4 @@
-#Research for project
+# Research for project
 
 ##  **How I researched this project**
 I took about 2 weeks researching this project as I wanted an in depth understanding of the problem at hand.  I began researching watching the lecture videos and with wikipedia.  I looked into Thompson's construction through wikipedia and found nearly everything I needed to know there.  I also checked out a few links from Thompson's construction's wiki page and found a lot of information relevant to the project.  I also learned a lot from Introduction to Graph Theory by Richard Trudeau which explained and consolidated the concepts of Graph Theory for me.  I also found the lecture material incredibly helpful as well as the videos.
@@ -6,15 +6,19 @@ I took about 2 weeks researching this project as I wanted an in depth understand
 ## Resources Expanded
 https://en.wikipedia.org/wiki/Regular_expression - This resource gave me insights into how to use and perform regular expressions, it explained the background and history of regular expressions as well as their purpose.  It also told me about the POSIX standard for regex engines and offered a helpful diagram on the Kleene star.
 
-    https://www.regular-expressions.info/engine.html - This site gave me a lot of information on regex engines and how they are supposed to perform. It also gave me some examples of what to implement in the regular expression engine.
+* https://www.regular-expressions.info/engine.html - This site gave me a lot of information on regex engines and how they are supposed to perform. It also gave me some examples of what to implement in the regular expression engine.
 
-    https://www.princeton.edu/~mlovett/reference/Regular-Expressions.pdf - This is a long resource and is about 196 pages I used this resource for reference as it offered more insights into how to apply the ideas discussed in lectures.  This resource is from Princeton University located in New Jersey.
+   * https://www.princeton.edu/~mlovett/reference/Regular-Expressions.pdf - This is a long resource and is about 196 pages I used this resource for reference as it offered more insights into how to apply the ideas discussed in lectures.  This resource is from Princeton University located in New Jersey.
 
-https://medium.com/@DmitrySoshnikov/building-a-regexp-machine-part-1-regular-grammars-d4986b585d7e - This resource goes over regular grammars and talks about building a regex engine.  It provided helpful diagrams and explanations which I tried to implement into the final build of the project.
-    https://medium.com/@DmitrySoshnikov/building-a-regexp-machine-part-2-finite-automata-nfa-fragments-5a7c5c005ef0 - This is essentially part two of above resource and discusses nfa fragments.
-    https://www.goodreads.com/book/show/388049.Introduction_to_Graph_Theory - This resource goes over the theory behind Graph theory which I thought would be useful for this module(Highly recommended book).  I found the ideas in this book were particularly useful and it really helped me understand what graph theory is and it's applications.  The book is more theory based and provided a lot of useful information which I applied to this project.
-    https://en.wikipedia.org/wiki/Thompson's_construction - This resource defines the implementation of thompsons construction and describes the theory behind it.  This resource was indispensable and really brought the whole project into focus for me.  It goes over everything that is necessary to know about the project in order to complete it.  It's also an interesting concept and shows how graph theory is applied in computer science.
-https://en.wikipedia.org/wiki/Infix_notation - Explains what infix notation is and also how it differs from postfix which really gave me a lot to think about in trying to apply the shunting yard algorithm.
+* https://medium.com/@DmitrySoshnikov/building-a-regexp-machine-part-1-regular-grammars-d4986b585d7e - This resource goes over regular grammars and talks about building a regex engine.  It provided helpful diagrams and explanations which I tried to implement into the final build of the project.
+    
+* https://medium.com/@DmitrySoshnikov/building-a-regexp-machine-part-2-finite-automata-nfa-fragments-5a7c5c005ef0 - This is essentially part two of above resource and discusses nfa fragments.
+    
+ * https://www.goodreads.com/book/show/388049.Introduction_to_Graph_Theory - This resource goes over the theory behind Graph theory which I thought would be useful for this module(Highly recommended book).  I found the ideas in this book were particularly useful and it really helped me understand what graph theory is and it's applications.  The book is more theory based and provided a lot of useful information which I applied to this project.
+   
+* https://en.wikipedia.org/wiki/Thompson's_construction - This resource defines the implementation of thompsons construction and describes the theory behind it.  This resource was indispensable and really brought the whole project into focus for me.  It goes over everything that is necessary to know about the project in order to complete it.  It's also an interesting concept and shows how graph theory is applied in computer science.
+
+* https://en.wikipedia.org/wiki/Infix_notation - Explains what infix notation is and also how it differs from postfix which really gave me a lot to think about in trying to apply the shunting yard algorithm.
   Course Materials
 
 
