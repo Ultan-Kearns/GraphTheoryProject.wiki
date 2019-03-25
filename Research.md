@@ -21,6 +21,7 @@ The majority of theory takes place in the operators class.  Each NFA I've create
 ![Or Operator](https://github.com/Ultan-Kearns/GraphTheoryProject/blob/master/Images/or.png)
 ![Plus operator](https://github.com/Ultan-Kearns/GraphTheoryProject/blob/master/Images/plus.png)
 ![Question operator](https://github.com/Ultan-Kearns/GraphTheoryProject/blob/master/Images/question.png)
+![Starts with operator](https://github.com/Ultan-Kearns/GraphTheoryProject/blob/master/Images/starts.png)
 
 ## Resources and why I chose them
 https://en.wikipedia.org/wiki/Regular_expression - This resource gave me insights into how to use and perform regular expressions, it explained the background and history of regular expressions as well as their purpose.  It also told me about the POSIX standard for regex engines and offered a helpful diagram on the Kleene star.
