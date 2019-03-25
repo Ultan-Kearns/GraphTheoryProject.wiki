@@ -12,6 +12,8 @@ A regular expression engine is designed for string pattern matching and has a wi
   * &ast; operator indicates zero or more occurrences of the character and is similar to the command above but will accept strings such as 1111 eg: 1&ast; accepts blank or any number of 1s
   * '+' operator indicates one or more of the preceding element and is very similar to &ast; eg: ab+c accepts abc, abbbc but does not accept ac and that is the crucial difference between '+' and &ast;
 
+## Explanation of theory behind the project
+The majority of theory takes place in the operators class.  Each NFA I've created can be thought of as a graph and I will include diagrams of the operations I've included in this project below:
 ## Resources and why I chose them
 https://en.wikipedia.org/wiki/Regular_expression - This resource gave me insights into how to use and perform regular expressions, it explained the background and history of regular expressions as well as their purpose.  It also told me about the POSIX standard for regex engines and offered a helpful diagram on the Kleene star.
 
