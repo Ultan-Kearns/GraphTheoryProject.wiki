@@ -1,5 +1,6 @@
 # **Graph Theory Project Year 3 - Ultan Kearns G00343745**
-
+## How to use
+**To run project type python regex.py in terminal** then select option 1 to perform on custom input or 2 to test predetermined input.
 ## About this project
 **Basic info section: This project is coded in python and uses 3  classes to perform  a regular expression on a string and evaluates to true or false depending on if the regular expression is detected in the query string. 
 Version: Python 3.6.7**
